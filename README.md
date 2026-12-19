@@ -20,6 +20,7 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env     # then put your API key in .env (never commit it)
 ```
+
 **If script execution or `pip.exe` is blocked** (common on managed laptops), skip activation and call the venv's Python directly:
 ```powershell
 python -m venv .venv
