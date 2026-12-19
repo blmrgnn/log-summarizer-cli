@@ -12,12 +12,19 @@ log file -> truncate/clean -> prompt + JSON schema -> LLM -> validate JSON -> pr
 
 (Add an architecture diagram here later.)
 
+
 ## Setup (Windows, PowerShell)
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 copy .env.example .env     # then put your API key in .env (never commit it)
+```
+**If script execution or `pip.exe` is blocked** (common on managed laptops), skip activation and call the venv's Python directly:
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+copy .env.example .env
 ```
 
 ## Usage
@@ -33,8 +40,10 @@ python src/summarize.py sample_logs/boot_failure.log
 
 ## Tests
 ```powershell
-pytest
+python -m pytest
 ```
+Or, with the venv Python: `.venv\Scripts\python.exe -m pytest`
+
 Test ideas: empty log, huge log, non-English text, invalid JSON from model.
 
 ## What failed / what I learned
