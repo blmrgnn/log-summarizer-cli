@@ -29,7 +29,7 @@ copy .env.example .env
 
 ## Usage
 ```powershell
-python src/summarize.py sample_logs/boot_failure.log
+.venv\Scripts\python.exe src/summarize.py sample_logs/boot_failure.log.
 ```
 
 ## Sample output
