@@ -1,0 +1,6 @@
+[    0.000000] Booting synthetic test device (sample log, not real)
+[    1.204112] mmc0: error -110 whilst initialising SD card
+[    2.310977] storage: retry 1 of 3
+[    3.415220] storage: retry 2 of 3
+[    4.520331] storage: retry 3 of 3
+[    4.520801] FAIL: rootfs not found, dropping to emergency shell

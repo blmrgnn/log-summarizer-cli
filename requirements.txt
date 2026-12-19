@@ -1,0 +1,3 @@
+python-dotenv
+pytest
+# add your chosen LLM SDK here (e.g. the provider's official Python package)
